@@ -1,0 +1,29 @@
+section,chapter,official_name,name
+operating,930,Services généraux,General services
+operating,930-5,Gestion des fonds européens,European funds management
+operating,931,Sécurité,Public safety
+operating,932,"Enseignement, formation professionnelle et apprentissage",Education and training
+operating,933,"Culture, vie sociale, jeunesse, sports et loisirs","Culture, youth and sport"
+operating,934,Santé et action sociale (hors APA et RSA),Health and social care
+operating,934-3,APA,Care allowance for the elderly
+operating,934-4,RSA,Minimum income benefit
+operating,935,Aménagement des territoires et habitat,Urban planning and housing
+operating,936,Action économique,Economic development
+operating,937,Environnement,"Environment (waste, cleaning, parks)"
+operating,938,Transports,Transport
+operating,940,Impositions directes,Direct taxes passed on
+operating,941,Autres impôts et taxes,Other taxes passed on
+operating,942,Dotations et participations,Grants passed on
+operating,943,Opérations financières,Interest on debt
+operating,944,Frais de fonctionnement des groupes d'élus,Political groups' expenses
+investment,900,Services généraux,General services
+investment,900-5,Gestion des fonds européens,European funds management
+investment,901,Sécurité,Public safety
+investment,902,"Enseignement, formation professionnelle et apprentissage",Education and training
+investment,903,"Culture, vie sociale, jeunesse, sports et loisirs","Culture, youth and sport"
+investment,904,Santé et action sociale (hors RSA),Health and social care
+investment,904-4,RSA,Minimum income benefit
+investment,905,Aménagement des territoires et habitat,Urban planning and housing
+investment,906,Action économique,Economic development
+investment,907,Environnement,"Environment (waste, cleaning, parks)"
+investment,908,Transports,Transport
