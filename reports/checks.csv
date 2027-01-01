@@ -1,0 +1,8 @@
+number,rule,failures
+1,"One row per year, section and chapter",0
+2,No chapter missing in any year,0
+3,Final budget = paid + accrued + carried forward + unused,0
+4,"Official accounts = open data file, by chapter, 2019 to 2024, to the cent",0
+5,"Spending by nature = spending by chapter, by function",0
+6,"Initial budget by nature = initial budget by chapter, by function",0
+7,"Operating total = published financial report, 2024 and 2025",0

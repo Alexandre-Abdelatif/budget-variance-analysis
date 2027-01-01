@@ -1,0 +1,28 @@
+section,chapter,name,years,years_over,years_under,cumulated_variance,cumulated_variance_pct,lowest_execution_rate_pct,pattern
+operating,941,Other taxes passed on,7,7,0,206521920.33,12.79,96.56,always over
+operating,934,Health and social care,7,6,1,183298585.97,1.44,99.08,always over
+operating,936,Economic development,7,5,2,170517602.97,45.14,62.62,mixed
+operating,938,Transport,7,6,1,84316990.44,1.85,93.81,always over
+operating,937,"Environment (waste, cleaning, parks)",7,4,3,55705494.40,1.06,98.17,mixed
+operating,930,General services,7,4,3,43107469.56,0.73,97.82,mixed
+operating,934-4,Minimum income benefit,7,4,3,34850343.92,1.12,99.27,mixed
+operating,935,Urban planning and housing,7,3,4,16505090.75,0.88,97.06,mixed
+operating,930-5,European funds management,7,1,6,-708462.22,-16.01,43.91,always under
+operating,933,"Culture, youth and sport",7,3,4,-2010570.71,-0.05,96.05,mixed
+operating,944,Political groups' expenses,7,4,3,-2434888.03,-9.82,63.31,mixed
+operating,942,Grants passed on,7,2,5,-6185516.00,-2.3,77.29,mixed
+operating,931,Public safety,7,3,4,-7927084.68,-0.26,98.25,mixed
+operating,934-3,Care allowance for the elderly,7,3,4,-9712547.00,-1.03,98.66,mixed
+operating,932,Education and training,7,2,5,-16172540.20,-0.3,97.76,mixed
+operating,943,Interest on debt,7,0,7,-45840938.24,-3.82,94.37,always under
+operating,940,Direct taxes passed on,7,3,4,-90939138.02,-0.96,92.5,mixed
+investment,908,Transport,7,5,2,241370816.92,20.75,94.22,mixed
+investment,902,Education and training,7,5,2,1420608.41,0.18,87.92,mixed
+investment,904-4,Minimum income benefit,7,1,6,-1182716.41,-36.51,22.25,always under
+investment,901,Public safety,7,2,5,-14141798.97,-8.28,80.79,mixed
+investment,903,"Culture, youth and sport",7,3,4,-33277289.34,-2.26,83.01,mixed
+investment,904,Health and social care,7,1,6,-46699994.00,-9.86,73.16,always under
+investment,907,"Environment (waste, cleaning, parks)",7,2,5,-72746278.38,-13.13,63.82,mixed
+investment,906,Economic development,7,1,6,-75627543.35,-27.66,63.11,always under
+investment,900,General services,7,2,5,-102989396.46,-8.76,71.63,mixed
+investment,905,Urban planning and housing,7,2,5,-371270245.51,-7.24,78.68,mixed

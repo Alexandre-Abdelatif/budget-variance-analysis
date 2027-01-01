@@ -1,0 +1,17 @@
+section,basis,method,years,mean_absolute_error,mean_chapter_errors,lowest_error,highest_error
+operating,final_budget,budget,6,156507018.36,156507018.36,87568546.38,303114907.12
+operating,final_budget,overall rate,6,50885966.67,127337279.35,-71666002.07,167999732.51
+operating,final_budget,chapter rate,6,39003910.28,90163391.22,-19191936.05,161033524.95
+operating,final_budget,average chapter rate,6,52882801.95,102615282.8,-17622380.33,177491774.51
+operating,initial_budget,budget,6,97575579.53,258213977.59,-212941820.3,-28291304.39
+operating,initial_budget,overall rate,6,88898007.88,264318567.25,-185125392.3,122440303.93
+operating,initial_budget,chapter rate,6,87871703.74,331917377.3,-175238776.56,170865822.7
+operating,initial_budget,average chapter rate,6,79037479.51,276317923.58,-175238776.56,105501163.3
+investment,final_budget,budget,6,178068282.44,178068282.44,60468051.7,301694288.72
+investment,final_budget,overall rate,6,74518750.25,112005960.73,-150449998.3,87186867.32
+investment,final_budget,chapter rate,6,75472083.11,100272193.06,-135769596.78,99040210.84
+investment,final_budget,average chapter rate,6,76910457.31,105421501.68,-167062575.81,94196116.76
+investment,initial_budget,budget,6,98695584.59,206256523.83,-79119080.95,225220595.2
+investment,initial_budget,overall rate,6,83835889.51,192608170.18,-253104562.34,117763334.67
+investment,initial_budget,chapter rate,6,90480001.17,195441407.68,-242771374.52,123776623.05
+investment,initial_budget,average chapter rate,6,118245842.44,210835784.82,-204040379.02,67689094.39

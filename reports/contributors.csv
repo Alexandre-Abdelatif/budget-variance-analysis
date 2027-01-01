@@ -1,0 +1,261 @@
+year,function,function_name,nature,nature_name,initial_budget,actual,variance_initial
+2020,0,General services and central items,014,Taxes passed on to other authorities,1695184738.00,1785130404.45,89945666.45
+2020,4,Health and social care,65,Grants and social benefits,1106750368.00,1153711000.79,46960632.79
+2020,4,Health and social care,011,Purchases and services,82721376.00,115601631.61,32880255.61
+2020,4-4,Minimum income benefit,65,Grants and social benefits,386668969.00,418338507.64,31669538.64
+2020,3,"Culture, youth and sport",65,Grants and social benefits,178024469.23,203411027.95,25386558.72
+2020,0,General services and central items,011,Purchases and services,168413837.27,190036828.61,21622991.34
+2020,7,"Environment (waste, cleaning, parks)",011,Purchases and services,217011765.00,232282263.00,15270498.00
+2020,0,General services and central items,65,Grants and social benefits,81596157.29,68032522.84,-13563634.45
+2020,6,Economic development,65,Grants and social benefits,31781000.00,44404537.68,12623537.68
+2020,2,Education and training,65,Grants and social benefits,182469475.12,194305485.52,11836010.40
+2020,3,"Culture, youth and sport",011,Purchases and services,80984820.77,73030906.03,-7953914.74
+2020,0,General services and central items,012,Staff,397244875.00,389440895.10,-7803979.90
+2020,4-3,Care allowance for the elderly,65,Grants and social benefits,129200000.00,122277342.24,-6922657.76
+2020,0,General services and central items,67,Exceptional costs,13000000.00,6922945.07,-6077054.93
+2020,8,Transport,011,Purchases and services,104190478.65,98750338.45,-5440140.20
+2020,7,"Environment (waste, cleaning, parks)",65,Grants and social benefits,129166000.00,123956700.35,-5209299.65
+2020,1,Public safety,012,Staff,160388975.00,155752471.79,-4636503.21
+2020,8,Transport,65,Grants and social benefits,450140769.00,445519567.72,-4621201.28
+2020,0,General services and central items,66,Interest on debt,145409172.00,141486585.94,-3922586.06
+2020,3,"Culture, youth and sport",012,Staff,312043992.00,308692130.75,-3351861.25
+2020,5,Urban planning and housing,012,Staff,162543020.00,159262212.26,-3280807.74
+2020,2,Education and training,012,Staff,502028161.00,498806730.71,-3221430.29
+2020,5,Urban planning and housing,011,Purchases and services,73501054.00,71105681.20,-2395372.80
+2020,4,Health and social care,012,Staff,510963429.67,508925542.39,-2037887.28
+2020,1,Public safety,65,Grants and social benefits,223010024.00,224901488.74,1891464.74
+2020,7,"Environment (waste, cleaning, parks)",012,Staff,318721450.00,320172559.31,1451109.31
+2020,0,General services and central items,6586,Political groups' expenses,4080699.00,2905385.45,-1175313.55
+2020,8,Transport,67,Exceptional costs,0.00,979787.72,979787.72
+2020,6,Economic development,011,Purchases and services,4082204.00,5060106.55,977902.55
+2020,4-4,Minimum income benefit,011,Purchases and services,12667811.00,13581270.29,913459.29
+2020,1,Public safety,011,Purchases and services,14414276.00,15133452.49,719176.49
+2020,5,Urban planning and housing,65,Grants and social benefits,16273080.00,16942569.86,669489.86
+2020,0-5,European funds management,65,Grants and social benefits,753467.00,305043.62,-448423.38
+2020,4-4,Minimum income benefit,012,Staff,11790135.00,11541004.91,-249130.09
+2020,4-3,Care allowance for the elderly,011,Purchases and services,808569.00,560303.55,-248265.45
+2020,8,Transport,012,Staff,69281250.00,69039894.14,-241355.86
+2020,2,Education and training,011,Purchases and services,42820000.88,42752076.22,-67924.66
+2020,4-3,Care allowance for the elderly,012,Staff,2687672.00,2636138.49,-51533.51
+2020,6,Economic development,012,Staff,10818472.00,10846591.21,28119.21
+2020,0-5,European funds management,012,Staff,386751.00,409971.32,23220.32
+2020,7,"Environment (waste, cleaning, parks)",67,Exceptional costs,0.00,12529.22,12529.22
+2020,0-5,European funds management,011,Purchases and services,87.00,237.00,150.00
+2021,0,General services and central items,65,Grants and social benefits,95854079.86,174797248.76,78943168.90
+2021,0,General services and central items,014,Taxes passed on to other authorities,1765494239.09,1806134381.38,40640142.29
+2021,4-4,Minimum income benefit,65,Grants and social benefits,411662400.00,439478423.18,27816023.18
+2021,4,Health and social care,65,Grants and social benefits,1126281624.00,1138116782.84,11835158.84
+2021,1,Public safety,012,Staff,168270126.00,156442359.44,-11827766.56
+2021,2,Education and training,011,Purchases and services,46486627.00,34820539.08,-11666087.92
+2021,0,General services and central items,66,Interest on debt,147401720.00,139107211.62,-8294508.38
+2021,0,General services and central items,011,Purchases and services,177377638.22,169159059.63,-8218578.59
+2021,4,Health and social care,011,Purchases and services,90000359.00,81830751.70,-8169607.30
+2021,0,General services and central items,012,Staff,398778095.00,393462341.08,-5315753.92
+2021,3,"Culture, youth and sport",011,Purchases and services,77761542.00,72585424.91,-5176117.09
+2021,3,"Culture, youth and sport",012,Staff,313825852.00,309191752.09,-4634099.91
+2021,7,"Environment (waste, cleaning, parks)",65,Grants and social benefits,126321289.00,121747291.12,-4573997.88
+2021,8,Transport,65,Grants and social benefits,446259000.00,449584119.87,3325119.87
+2021,2,Education and training,012,Staff,504670854.00,507994629.83,3323775.83
+2021,5,Urban planning and housing,011,Purchases and services,75111308.00,71990591.83,-3120716.17
+2021,8,Transport,011,Purchases and services,103806314.00,101026036.03,-2780277.97
+2021,6,Economic development,011,Purchases and services,6691040.65,4114700.71,-2576339.94
+2021,4-4,Minimum income benefit,011,Purchases and services,10903457.00,13284448.29,2380991.29
+2021,4-3,Care allowance for the elderly,65,Grants and social benefits,119200000.00,121396417.24,2196417.24
+2021,6,Economic development,65,Grants and social benefits,34265000.00,36181393.67,1916393.67
+2021,2,Education and training,65,Grants and social benefits,189238415.50,190985328.87,1746913.37
+2021,1,Public safety,011,Purchases and services,15205535.00,13945565.97,-1259969.03
+2021,7,"Environment (waste, cleaning, parks)",012,Staff,320785885.00,321847442.18,1061557.18
+2021,0,General services and central items,67,Exceptional costs,13000000.00,11941775.49,-1058224.51
+2021,0,General services and central items,6586,Political groups' expenses,4100355.00,3125181.01,-975173.99
+2021,8,Transport,012,Staff,69813421.00,69136834.71,-676586.29
+2021,6,Economic development,012,Staff,11272466.00,10745874.03,-526591.97
+2021,4-4,Minimum income benefit,012,Staff,11848446.00,12334356.78,485910.78
+2021,4-3,Care allowance for the elderly,011,Purchases and services,808610.00,490062.87,-318547.13
+2021,0-5,European funds management,012,Staff,488659.00,214617.24,-274041.76
+2021,3,"Culture, youth and sport",65,Grants and social benefits,175444045.00,175644512.69,200467.69
+2021,4,Health and social care,012,Staff,514235632.00,514435307.57,199675.57
+2021,8,Transport,67,Exceptional costs,300000.00,492741.97,192741.97
+2021,7,"Environment (waste, cleaning, parks)",011,Purchases and services,224302357.00,224148244.98,-154112.02
+2021,5,Urban planning and housing,65,Grants and social benefits,15945450.00,16077518.30,132068.30
+2021,1,Public safety,65,Grants and social benefits,226217334.00,226312805.29,95471.29
+2021,6,Economic development,67,Exceptional costs,0.00,57734.53,57734.53
+2021,5,Urban planning and housing,012,Staff,163334875.00,163382968.70,48093.70
+2021,4-3,Care allowance for the elderly,012,Staff,2800955.00,2844351.18,43396.18
+2021,4,Health and social care,67,Exceptional costs,0.00,2444.12,2444.12
+2021,7,"Environment (waste, cleaning, parks)",67,Exceptional costs,0.00,1764.00,1764.00
+2021,0-5,European funds management,011,Purchases and services,87.00,0.00,-87.00
+2022,0,General services and central items,014,Taxes passed on to other authorities,1817766115.05,1862361339.61,44595224.56
+2022,7,"Environment (waste, cleaning, parks)",011,Purchases and services,227868987.00,269658084.44,41789097.44
+2022,0,General services and central items,65,Grants and social benefits,107045434.80,65830837.08,-41214597.72
+2022,4,Health and social care,65,Grants and social benefits,1169140137.99,1208264949.06,39124811.07
+2022,5,Urban planning and housing,011,Purchases and services,74393421.00,92787718.57,18394297.57
+2022,0,General services and central items,67,Exceptional costs,13000000.00,28530880.44,15530880.44
+2022,4-3,Care allowance for the elderly,65,Grants and social benefits,129000000.00,119482887.19,-9517112.81
+2022,1,Public safety,012,Staff,170395444.00,161562404.53,-8833039.47
+2022,2,Education and training,011,Purchases and services,44967587.00,36801587.13,-8165999.87
+2022,7,"Environment (waste, cleaning, parks)",65,Grants and social benefits,321773609.00,328391855.41,6618246.41
+2022,8,Transport,011,Purchases and services,104164653.00,110088624.59,5923971.59
+2022,4,Health and social care,011,Purchases and services,83356062.01,77871408.53,-5484653.48
+2022,0,General services and central items,011,Purchases and services,179757831.45,185051110.73,5293279.28
+2022,0,General services and central items,012,Staff,398830150.00,403897119.25,5066969.25
+2022,8,Transport,65,Grants and social benefits,464984120.00,469789240.82,4805120.82
+2022,7,"Environment (waste, cleaning, parks)",012,Staff,331772130.00,336280240.16,4508110.16
+2022,4-4,Minimum income benefit,65,Grants and social benefits,421384546.00,425665235.74,4280689.74
+2022,5,Urban planning and housing,012,Staff,165173612.00,169290067.57,4116455.57
+2022,2,Education and training,65,Grants and social benefits,186458893.00,189896992.64,3438099.64
+2022,1,Public safety,011,Purchases and services,16428101.00,19717424.38,3289323.38
+2022,1,Public safety,65,Grants and social benefits,226467334.00,229711746.97,3244412.97
+2022,2,Education and training,012,Staff,512878077.00,509646311.08,-3231765.92
+2022,4,Health and social care,012,Staff,527277658.00,525200056.29,-2077601.71
+2022,3,"Culture, youth and sport",011,Purchases and services,77988869.00,75918053.82,-2070815.18
+2022,3,"Culture, youth and sport",012,Staff,319894186.00,321877401.53,1983215.53
+2022,6,Economic development,011,Purchases and services,5997318.00,4106380.29,-1890937.71
+2022,8,Transport,012,Staff,71541147.00,70202371.49,-1338775.51
+2022,4-4,Minimum income benefit,012,Staff,11959125.00,12989068.63,1029943.63
+2022,4-4,Minimum income benefit,011,Purchases and services,12514571.00,11618407.14,-896163.86
+2022,3,"Culture, youth and sport",65,Grants and social benefits,176759061.00,177329125.33,570064.33
+2022,6,Economic development,65,Grants and social benefits,31811347.00,31339874.10,-471472.90
+2022,4-3,Care allowance for the elderly,012,Staff,2731645.00,3172499.84,440854.84
+2022,0,General services and central items,66,Interest on debt,142511720.00,142120686.05,-391033.95
+2022,5,Urban planning and housing,65,Grants and social benefits,14621400.00,14975052.99,353652.99
+2022,4-3,Care allowance for the elderly,011,Purchases and services,658654.00,471408.89,-187245.11
+2022,6,Economic development,012,Staff,11239434.00,11424862.06,185428.06
+2022,8,Transport,67,Exceptional costs,300000.00,468420.81,168420.81
+2022,0-5,European funds management,012,Staff,424825.00,263776.23,-161048.77
+2022,6,Economic development,67,Exceptional costs,0.00,121148.87,121148.87
+2022,0,General services and central items,6586,Political groups' expenses,3010645.00,3043925.01,33280.01
+2022,5,Urban planning and housing,67,Exceptional costs,0.00,26626.63,26626.63
+2022,0-5,European funds management,011,Purchases and services,246.00,210.00,-36.00
+2023,4,Health and social care,65,Grants and social benefits,1211580631.00,1270210422.42,58629791.42
+2023,0,General services and central items,014,Taxes passed on to other authorities,1846912015.00,1807013607.81,-39898407.19
+2023,4,Health and social care,012,Staff,561544210.00,537076305.43,-24467904.57
+2023,7,"Environment (waste, cleaning, parks)",011,Purchases and services,267593153.00,286247719.80,18654566.80
+2023,1,Public safety,012,Staff,186664892.00,168910980.45,-17753911.55
+2023,0,General services and central items,65,Grants and social benefits,85066758.00,69466605.38,-15600152.62
+2023,4-4,Minimum income benefit,65,Grants and social benefits,443983136.00,428733332.10,-15249803.90
+2023,8,Transport,011,Purchases and services,96564892.00,110318920.48,13754028.48
+2023,0,General services and central items,011,Purchases and services,180485177.00,191724093.84,11238916.84
+2023,2,Education and training,65,Grants and social benefits,202686788.00,213560849.74,10874061.74
+2023,0,General services and central items,012,Staff,400032950.00,409891377.33,9858427.33
+2023,3,"Culture, youth and sport",65,Grants and social benefits,181931405.00,190415926.66,8484521.66
+2023,2,Education and training,012,Staff,524757798.00,532524314.79,7766516.79
+2023,3,"Culture, youth and sport",011,Purchases and services,82867768.00,90618835.19,7751067.19
+2023,0,General services and central items,66,Interest on debt,177886636.00,170972092.82,-6914543.18
+2023,4,Health and social care,011,Purchases and services,86296681.00,79722489.73,-6574191.27
+2023,2,Education and training,011,Purchases and services,44898212.00,38538571.62,-6359640.38
+2023,1,Public safety,65,Grants and social benefits,242464281.00,248581300.07,6117019.07
+2023,7,"Environment (waste, cleaning, parks)",65,Grants and social benefits,141480850.00,135764014.70,-5716835.30
+2023,4-3,Care allowance for the elderly,65,Grants and social benefits,130000000.00,135310666.57,5310666.57
+2023,6,Economic development,65,Grants and social benefits,26859972.00,31711795.73,4851823.73
+2023,5,Urban planning and housing,011,Purchases and services,76180673.00,79924291.76,3743618.76
+2023,8,Transport,012,Staff,77476184.00,73885121.65,-3591062.35
+2023,8,Transport,65,Grants and social benefits,495115933.00,498462348.05,3346415.05
+2023,6,Economic development,014,Taxes passed on to other authorities,12954546.00,16054234.25,3099688.25
+2023,5,Urban planning and housing,65,Grants and social benefits,22716140.00,24829548.35,2113408.35
+2023,7,"Environment (waste, cleaning, parks)",012,Staff,349518340.00,351617350.22,2099010.22
+2023,0,General services and central items,67,Exceptional costs,13000000.00,14577640.11,1577640.11
+2023,5,Urban planning and housing,012,Staff,174551494.00,175837472.41,1285978.41
+2023,1,Public safety,011,Purchases and services,15699869.00,14530730.76,-1169138.24
+2023,4-4,Minimum income benefit,011,Purchases and services,12199832.00,11146390.71,-1053441.29
+2023,6,Economic development,011,Purchases and services,4918672.00,3997868.56,-920803.44
+2023,4-4,Minimum income benefit,012,Staff,12835835.00,13720020.61,884185.61
+2023,3,"Culture, youth and sport",012,Staff,337409181.00,337918957.16,509776.16
+2023,8,Transport,67,Exceptional costs,300000.00,24243.07,-275756.93
+2023,4-3,Care allowance for the elderly,012,Staff,3778695.00,3513531.59,-265163.41
+2023,4-3,Care allowance for the elderly,011,Purchases and services,460813.00,657556.11,196743.11
+2023,0-5,European funds management,012,Staff,438646.00,332714.42,-105931.58
+2023,6,Economic development,67,Exceptional costs,0.00,88988.76,88988.76
+2023,6,Economic development,012,Staff,11644698.00,11562425.10,-82272.90
+2023,5,Urban planning and housing,67,Exceptional costs,0.00,45078.03,45078.03
+2023,1,Public safety,6586,Political groups' expenses,41748.00,0.00,-41748.00
+2023,0,General services and central items,6586,Political groups' expenses,3108587.00,3124055.42,15468.42
+2023,0-5,European funds management,011,Purchases and services,254.00,540.00,286.00
+2024,6,Economic development,014,Taxes passed on to other authorities,25227312.00,151072930.70,125845618.70
+2024,0,General services and central items,014,Taxes passed on to other authorities,1894360667.00,1809630952.35,-84729714.65
+2024,4,Health and social care,65,Grants and social benefits,1291059415.26,1343263846.35,52204431.09
+2024,3,"Culture, youth and sport",65,Grants and social benefits,221678773.00,184633370.83,-37045402.17
+2024,4,Health and social care,012,Staff,577226129.82,550659233.91,-26566895.91
+2024,8,Transport,65,Grants and social benefits,495431057.00,519681211.18,24250154.18
+2024,3,"Culture, youth and sport",011,Purchases and services,129241923.00,144611370.96,15369447.96
+2024,0,General services and central items,012,Staff,423332745.00,437814109.71,14481364.71
+2024,8,Transport,011,Purchases and services,114382018.00,128626774.06,14244756.06
+2024,2,Education and training,65,Grants and social benefits,219393485.00,232921526.49,13528041.49
+2024,1,Public safety,65,Grants and social benefits,256699243.00,269774394.67,13075151.67
+2024,2,Education and training,012,Staff,572409374.00,563239905.28,-9169468.72
+2024,0,General services and central items,65,Grants and social benefits,92664120.00,83603440.15,-9060679.85
+2024,0,General services and central items,66,Interest on debt,213000195.00,204227369.58,-8772825.42
+2024,0,General services and central items,011,Purchases and services,200841463.00,209459679.72,8618216.72
+2024,4-4,Minimum income benefit,65,Grants and social benefits,441474176.00,433561352.98,-7912823.02
+2024,4-3,Care allowance for the elderly,65,Grants and social benefits,133086000.00,140630871.54,7544871.54
+2024,7,"Environment (waste, cleaning, parks)",65,Grants and social benefits,140173675.00,134969365.75,-5204309.25
+2024,4,Health and social care,011,Purchases and services,88574156.92,83469619.62,-5104537.30
+2024,2,Education and training,011,Purchases and services,43599480.00,38624205.85,-4975274.15
+2024,6,Economic development,65,Grants and social benefits,31220778.00,35879251.49,4658473.49
+2024,0,General services and central items,67,Exceptional costs,15000000.00,10560995.60,-4439004.40
+2024,4-4,Minimum income benefit,011,Purchases and services,12696551.00,9336487.22,-3360063.78
+2024,6,Economic development,011,Purchases and services,6250794.00,3681042.93,-2569751.07
+2024,5,Urban planning and housing,012,Staff,187285664.00,189357332.88,2071668.88
+2024,7,"Environment (waste, cleaning, parks)",011,Purchases and services,294694827.00,293027980.55,-1666846.45
+2024,5,Urban planning and housing,011,Purchases and services,83361798.00,81953595.33,-1408202.67
+2024,1,Public safety,012,Staff,193790867.00,194895453.78,1104586.78
+2024,1,Public safety,011,Purchases and services,16505039.00,15717682.89,-787356.11
+2024,7,"Environment (waste, cleaning, parks)",012,Staff,375707511.00,374983533.22,-723977.78
+2024,7,"Environment (waste, cleaning, parks)",67,Exceptional costs,0.00,563186.01,563186.01
+2024,6,Economic development,012,Staff,11771158.00,12297552.20,526394.20
+2024,4-3,Care allowance for the elderly,012,Staff,4006011.00,3554102.46,-451908.54
+2024,5,Urban planning and housing,65,Grants and social benefits,29617231.00,30048309.62,431078.62
+2024,4-4,Minimum income benefit,012,Staff,13918695.00,13587954.02,-330740.98
+2024,4-3,Care allowance for the elderly,011,Purchases and services,510868.00,299859.57,-211008.43
+2024,0-5,European funds management,012,Staff,462135.00,303776.68,-158358.32
+2024,3,"Culture, youth and sport",012,Staff,360571284.00,360696558.27,125274.27
+2024,8,Transport,67,Exceptional costs,118000.00,13868.73,-104131.27
+2024,1,Public safety,6586,Political groups' expenses,43577.00,0.00,-43577.00
+2024,8,Transport,012,Staff,78444074.00,78483796.75,39722.75
+2024,0,General services and central items,6586,Political groups' expenses,3478793.00,3506530.82,27737.82
+2024,5,Urban planning and housing,67,Exceptional costs,0.00,1768.88,1768.88
+2024,3,"Culture, youth and sport",67,Exceptional costs,0.00,359.49,359.49
+2024,0-5,European funds management,011,Purchases and services,256.00,605.60,349.60
+2025,4,Health and social care,65,Grants and social benefits,1365342049.00,1410989960.13,45647911.13
+2025,0,General services and central items,014,Taxes passed on to other authorities,1771839512.00,1816048472.00,44208960.00
+2025,8,Transport,011,Purchases and services,117810510.00,144113288.18,26302778.18
+2025,6,Economic development,014,Taxes passed on to other authorities,0.00,24802489.02,24802489.02
+2025,8,Transport,65,Grants and social benefits,526886295.00,512122642.83,-14763652.17
+2025,4-4,Minimum income benefit,65,Grants and social benefits,448141576.00,434642613.40,-13498962.60
+2025,7,"Environment (waste, cleaning, parks)",65,Grants and social benefits,144767583.00,132257399.10,-12510183.90
+2025,4,Health and social care,012,Staff,578605379.00,566410039.06,-12195339.94
+2025,0,General services and central items,65,Grants and social benefits,94486861.00,82850610.76,-11636250.24
+2025,0,General services and central items,66,Interest on debt,224518673.00,214920287.60,-9598385.40
+2025,0,General services and central items,012,Staff,445584750.00,437248721.36,-8336028.64
+2025,0,General services and central items,011,Purchases and services,211691393.00,204166902.80,-7524490.20
+2025,2,Education and training,011,Purchases and services,47797313.00,40691816.04,-7105496.96
+2025,1,Public safety,012,Staff,201537279.00,207432590.84,5895311.84
+2025,3,"Culture, youth and sport",65,Grants and social benefits,181220787.00,186017781.77,4796994.77
+2025,3,"Culture, youth and sport",011,Purchases and services,82015673.00,77814267.82,-4201405.18
+2025,4-3,Care allowance for the elderly,65,Grants and social benefits,140851690.00,137226603.55,-3625086.45
+2025,5,Urban planning and housing,011,Purchases and services,79020688.00,75769343.16,-3251344.84
+2025,1,Public safety,65,Grants and social benefits,260586083.00,257896664.27,-2689418.73
+2025,7,"Environment (waste, cleaning, parks)",011,Purchases and services,280060129.00,277376394.72,-2683734.28
+2025,4-4,Minimum income benefit,011,Purchases and services,12773758.00,10307515.75,-2466242.25
+2025,0,General services and central items,67,Exceptional costs,15000000.00,12856089.75,-2143910.25
+2025,4,Health and social care,011,Purchases and services,86572033.00,88430525.52,1858492.52
+2025,2,Education and training,012,Staff,587076464.00,585328006.13,-1748457.87
+2025,1,Public safety,011,Purchases and services,19929458.00,18254395.22,-1675062.78
+2025,3,"Culture, youth and sport",012,Staff,370620464.00,369245242.46,-1375221.54
+2025,2,Education and training,65,Grants and social benefits,239759175.00,238446205.98,-1312969.02
+2025,7,"Environment (waste, cleaning, parks)",012,Staff,381446195.00,380563715.37,-882479.63
+2025,5,Urban planning and housing,012,Staff,192012255.00,192737102.65,724847.65
+2025,5,Urban planning and housing,67,Exceptional costs,0.00,616402.41,616402.41
+2025,6,Economic development,011,Purchases and services,4597411.00,4071475.96,-525935.04
+2025,6,Economic development,65,Grants and social benefits,36128860.00,35730901.55,-397958.45
+2025,8,Transport,012,Staff,79681072.00,79302357.57,-378714.43
+2025,6,Economic development,012,Staff,12719022.00,12431737.44,-287284.56
+2025,8,Transport,67,Exceptional costs,50000.00,294480.99,244480.99
+2025,4-3,Care allowance for the elderly,011,Purchases and services,516595.00,281537.71,-235057.29
+2025,4-4,Minimum income benefit,012,Staff,14242411.00,14454907.87,212496.87
+2025,0,General services and central items,6586,Political groups' expenses,3525685.00,3592061.86,66376.86
+2025,0-5,European funds management,012,Staff,326138.00,282594.91,-43543.09
+2025,4-3,Care allowance for the elderly,012,Staff,3702932.00,3661301.41,-41630.59
+2025,5,Urban planning and housing,65,Grants and social benefits,17812367.00,17838818.40,26451.40
+2025,7,"Environment (waste, cleaning, parks)",67,Exceptional costs,0.00,15528.07,15528.07
+2025,3,"Culture, youth and sport",67,Exceptional costs,0.00,6213.00,6213.00
+2025,0-5,European funds management,011,Purchases and services,688.00,504.00,-184.00
